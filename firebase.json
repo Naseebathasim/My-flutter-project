@@ -1,0 +1,28 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "leezza-fashion-store",
+          "appId": "1:97683152433:android:b232c5a2d94f20676bff10",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "leezza-fashion-store",
+          "configurations": {
+            "android": "1:97683152433:android:b232c5a2d94f20676bff10",
+            "ios": "1:97683152433:ios:7ce3b7efa00bd9136bff10",
+            "macos": "1:97683152433:ios:7ce3b7efa00bd9136bff10",
+            "web": "1:97683152433:web:0107b69bf16cd2f76bff10",
+            "windows": "1:97683152433:web:5b56bcfb33c1f8a76bff10"
+          }
+        }
+      }
+    }
+  }
+}

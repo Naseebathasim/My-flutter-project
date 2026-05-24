@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "97683152433",
+    "project_id": "leezza-fashion-store",
+    "storage_bucket": "leezza-fashion-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:97683152433:android:b232c5a2d94f20676bff10",
+        "android_client_info": {
+          "package_name": "com.example.leezza_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAf_8jchhIV8j3TACT0nRasWEBeF-LA7Aw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
